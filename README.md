@@ -1,128 +1,227 @@
-# 🌟 Moon Star Trading Company
+# 🌟 Moon Star Automobile
 
 <p align="center">
-  <strong>A Modern Bilingual Corporate Website for Moon Star Trading Company</strong>
+  <strong>Moon Star Trading Company</strong>
+  <br />
+  Automotive Spare Parts & Safety Solutions
   <br />
   Dammam, Saudi Arabia 🇸🇦
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Angular-Frontend-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Angular-22-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular 22" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/SCSS-Styling-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS" />
   <img src="https://img.shields.io/badge/Responsive-Design-22C55E?style=for-the-badge" alt="Responsive Design" />
 </p>
 
 ---
 
-## 📌 About the Project
+## 📖 About the Project
 
-**Moon Star Trading Company** is a modern, responsive corporate website developed to present the company's automotive spare parts, vehicle brands, safety products, branch information, and contact details.
+**Moon Star Automobile** is a modern, responsive corporate website developed for **Moon Star Trading Company**, based in Dammam, Saudi Arabia.
 
-The website is designed with a clean and professional interface, providing a smooth browsing experience across desktop, tablet, and mobile devices.
+The website presents the company's automotive spare parts, vehicle makes, safety products, branch information and contact details through a clean and professional user interface.
 
-It supports both **English and Arabic**, with right-to-left (RTL) layout support for Arabic users.
+Built with Angular and TypeScript, the application focuses on responsive design, maintainable components and JSON-based content management.
 
-## ✨ Key Features
+It supports both English and Arabic, including right-to-left (RTL) layout support.
 
-- 🌐 **Bilingual Website** – English and Arabic language support.
-- ↔️ **RTL Support** – Proper right-to-left layout for Arabic.
-- 🎨 **Modern UI/UX** – Professional navy and orange visual identity.
-- 🌓 **Theme Switching** – Light and dark theme support.
-- 📱 **Responsive Design** – Optimized for desktop, tablet, and mobile.
-- 🚗 **Automotive Spare Parts** – Browse automotive spare parts and product categories.
-- 🏷️ **Vehicle Makes** – Explore supported vehicle brands.
+## ✨ Features
+
+- 🌐 **Bilingual Support** – English and Arabic languages.
+- ↔️ **RTL Layout** – Arabic right-to-left support.
+- 🎨 **Modern UI/UX** – Professional navy and orange design.
+- 🌓 **Theme Switching** – Light and dark themes.
+- 📱 **Responsive Design** – Desktop, tablet and mobile support.
+- 🚗 **Auto Spare Parts** – Browse automotive spare parts and categories.
+- 🏷️ **Vehicle Makes** – Display supported vehicle brands.
 - 🦺 **Safety Items** – Dedicated safety products section.
-- 📍 **Branch Information** – Explore company branch details.
-- 🔎 **Search Functionality** – Search across website content.
-- 💬 **WhatsApp Integration** – Direct customer enquiries through WhatsApp.
+- 📍 **Branches** – Company branch information.
+- 🔎 **Search Overlay** – Search across website content.
+- 💬 **WhatsApp Integration** – Direct customer enquiries.
 - 📞 **Quick Contact** – Click-to-call and email functionality.
-- 📂 **JSON-Based Content** – Manage website content through structured JSON files.
+- 📂 **JSON Content Management** – Manage website content through structured JSON files.
+- 🧩 **Reusable Components** – Shared navbar, footer and search components.
 
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Angular | Frontend framework |
-| TypeScript | Application programming |
+| Angular 22 | Frontend framework |
+| TypeScript | Application development |
 | HTML5 | Website structure |
 | SCSS | Component styling |
-| Tailwind CSS v4 | Utility-first styling |
+| Tailwind CSS v4 | Utility-first CSS |
 | JSON | Content management |
 | Angular Router | Application navigation |
-| RxJS / Angular Signals | Reactive application functionality |
+| Angular Signals / RxJS | Reactive functionality |
 | Git & GitHub | Version control |
 
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
-moon-star-trading-company/
+moon-star-automobile/
 │
 ├── public/
+│   ├── data/
+│   │   ├── auto-parts.json
+│   │   ├── branches.json
+│   │   ├── contact.json
+│   │   ├── home.json
+│   │   ├── safety-items.json
+│   │   ├── site.json
+│   │   └── vehicle-makes.json
+│   │
+│   ├── images/
+│   │   ├── brands/
+│   │   ├── vehicle-makes/
+│   │   │   ├── fuso-truck.png
+│   │   │   ├── isuzu-truck.png
+│   │   │   ├── mazda-car.png
+│   │   │   └── mitsubishi-pickup.png
+│   │   │
+│   │   ├── automotive-hero.png
+│   │   ├── logo.png
+│   │   └── safety-items.png
+│   │
+│   └── favicon.ico
 │
 ├── src/
 │   ├── app/
 │   │   ├── core/
 │   │   │   ├── services/
-│   │   │   └── ...
-│   │   │
-│   │   ├── shared/
-│   │   │   ├── navbar/
-│   │   │   ├── footer/
-│   │   │   └── ...
+│   │   │   │   ├── content.service.ts
+│   │   │   │   ├── language.service.ts
+│   │   │   │   ├── search.service.ts
+│   │   │   │   └── theme.service.ts
+│   │   │   │
+│   │   │   ├── contact.ts
+│   │   │   └── storage.ts
 │   │   │
 │   │   ├── pages/
-│   │   │   ├── home/
 │   │   │   ├── auto-spare-parts/
-│   │   │   ├── vehicle-makes/
-│   │   │   ├── safety-items/
+│   │   │   │   ├── auto-spare-parts.html
+│   │   │   │   ├── auto-spare-parts.scss
+│   │   │   │   ├── auto-spare-parts.spec.ts
+│   │   │   │   └── auto-spare-parts.ts
+│   │   │   │
 │   │   │   ├── branches/
-│   │   │   └── contact/
+│   │   │   │   ├── branches.html
+│   │   │   │   ├── branches.scss
+│   │   │   │   ├── branches.spec.ts
+│   │   │   │   └── branches.ts
+│   │   │   │
+│   │   │   ├── contact/
+│   │   │   │   ├── contact.html
+│   │   │   │   ├── contact.scss
+│   │   │   │   ├── contact.spec.ts
+│   │   │   │   └── contact.ts
+│   │   │   │
+│   │   │   ├── home/
+│   │   │   │   ├── home.html
+│   │   │   │   ├── home.scss
+│   │   │   │   ├── home.spec.ts
+│   │   │   │   └── home.ts
+│   │   │   │
+│   │   │   ├── not-found/
+│   │   │   │   ├── not-found.html
+│   │   │   │   ├── not-found.scss
+│   │   │   │   ├── not-found.spec.ts
+│   │   │   │   └── not-found.ts
+│   │   │   │
+│   │   │   ├── safety-items/
+│   │   │   │   ├── safety-items.html
+│   │   │   │   ├── safety-items.scss
+│   │   │   │   ├── safety-items.spec.ts
+│   │   │   │   └── safety-items.ts
+│   │   │   │
+│   │   │   └── vehicle-makes/
+│   │   │       ├── vehicle-makes.html
+│   │   │       ├── vehicle-makes.scss
+│   │   │       ├── vehicle-makes.spec.ts
+│   │   │       └── vehicle-makes.ts
 │   │   │
-│   │   └── ...
+│   │   ├── shared/
+│   │   │   ├── footer/
+│   │   │   │   ├── footer.html
+│   │   │   │   ├── footer.scss
+│   │   │   │   ├── footer.spec.ts
+│   │   │   │   └── footer.ts
+│   │   │   │
+│   │   │   ├── navbar/
+│   │   │   │   ├── navbar.html
+│   │   │   │   ├── navbar.scss
+│   │   │   │   ├── navbar.spec.ts
+│   │   │   │   └── navbar.ts
+│   │   │   │
+│   │   │   └── search-overlay/
+│   │   │       ├── search-overlay.html
+│   │   │       ├── search-overlay.scss
+│   │   │       ├── search-overlay.spec.ts
+│   │   │       └── search-overlay.ts
+│   │   │
+│   │   ├── app.config.ts
+│   │   ├── app.html
+│   │   ├── app.routes.ts
+│   │   ├── app.scss
+│   │   ├── app.spec.ts
+│   │   └── app.ts
 │   │
-│   ├── assets/
-│   │   └── data/
-│   │       ├── site.json
-│   │       ├── auto-parts.json
-│   │       └── ...
-│   │
-│   ├── styles.css
-│   └── index.html
+│   ├── index.html
+│   ├── main.ts
+│   └── styles.css
 │
+├── .editorconfig
+├── .gitignore
+├── .postcssrc.json
+├── .prettierrc
 ├── angular.json
 ├── package.json
 ├── package-lock.json
+├── README.md
+├── tsconfig.app.json
 ├── tsconfig.json
-├── .gitignore
-└── README.md
+└── tsconfig.spec.json
 ```
 
-*Note: This is an illustrative project structure. Actual folders may differ depending on the current implementation.*
+## 🗂️ Content Management
+
+Website content is maintained using JSON files inside `public/data/`.
+
+| File | Description |
+|---|---|
+| `site.json` | Company details, navigation and shared website content |
+| `home.json` | Homepage content |
+| `auto-parts.json` | Automotive spare parts information |
+| `vehicle-makes.json` | Vehicle brands and related content |
+| `safety-items.json` | Safety products information |
+| `branches.json` | Branch information |
+| `contact.json` | Contact page content |
+
+This structure makes it easier to update website content without changing component templates.
 
 ## 🚀 Getting Started
-
-Follow these instructions to run the project locally.
 
 ### Prerequisites
 
 Make sure you have installed:
 
-- Node.js
+- Node.js (compatible with your Angular CLI version)
 - npm
-- Angular CLI
 - Git
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/moon-star-trading-company.git
+git clone https://github.com/YOUR_USERNAME/moon-star-automobile.git
 ```
 
 ### 2. Navigate to the Project
 
 ```bash
-cd moon-star-trading-company
+cd moon-star-automobile
 ```
 
 ### 3. Install Dependencies
@@ -131,13 +230,13 @@ cd moon-star-trading-company
 npm install
 ```
 
-### 4. Run the Development Server
+### 4. Start the Development Server
 
 ```bash
 ng serve
 ```
 
-### 5. Open in Browser
+### 5. Open the Website
 
 Visit:
 
@@ -145,76 +244,75 @@ Visit:
 http://localhost:4200/
 ```
 
-The application will automatically reload when source files are changed.
+The development server automatically reloads when source files are updated.
 
 ## 🌍 Language Support
 
-The website supports two languages:
-
-| Language | Direction |
+| Language | Layout Direction |
 |---|---|
-| English | LTR |
-| Arabic | RTL |
+| English | Left-to-Right (LTR) |
+| Arabic | Right-to-Left (RTL) |
 
-Website content is maintained in JSON files to make content updates easier.
+Language-specific website content is maintained in `site.json` and the respective page JSON files.
 
 ## 🎨 Design Identity
 
-The website follows a professional corporate visual identity.
+The website uses a consistent corporate design system.
 
-| Element | Design |
+| Design Element | Style |
 |---|---|
 | Primary Colour | Navy Blue |
 | Accent Colour | Orange |
-| Background | Light / Dark |
-| Typography | Clean and modern |
+| Background | Light and Dark |
+| Typography | Modern and readable |
 | Layout | Responsive |
-| Language | English / Arabic |
+| Icons | SVG / icon library |
+| Language | English and Arabic |
 
-## 📞 Contact Information
+## 📞 Company Information
 
 **Moon Star Trading Company**
 
 📍 Dammam, Saudi Arabia
 
-📱 Phone: +966 57 055 3126
+📱 **Phone:** +966 57 055 3126
 
-📧 Email: moonstardammam@gmail.com
+📧 **Email:** moonstardammam@gmail.com
 
-💬 WhatsApp: [Chat with Moon Star](https://wa.me/966570553126)
+💬 **WhatsApp:** [Chat with Moon Star](https://wa.me/966570553126)
 
-## 🔄 Development Workflow
+## 🔄 Git Workflow
 
-To contribute or update the project:
+To update the repository after making changes:
 
 ```bash
-# Check project changes
+# Check changes
 git status
 
-# Stage changes
+# Stage files
 git add .
 
 # Commit changes
-git commit -m "Update website functionality and design"
+git commit -m "Update website design and functionality"
 
-# Push to GitHub
+# Push changes
 git push
 ```
 
-## 📌 Future Enhancements
+## 🚧 Future Enhancements
 
 - [ ] Advanced product filtering and search.
-- [ ] Product detail pages.
+- [ ] Individual product detail pages.
 - [ ] Product enquiry management.
 - [ ] Admin dashboard for content management.
-- [ ] Improved SEO and performance optimization.
-- [ ] Additional business information and branch features.
+- [ ] Improved SEO and performance.
+- [ ] Additional branch and business information.
 
 ## 📄 License
 
 This project is developed for **Moon Star Trading Company**.
 
-All company branding, business information, and related assets belong to their respective owners. Reuse or redistribution should be subject to the company's permission.
+Company branding, business information and related assets belong to their respective owners. Reproduction or redistribution requires appropriate permission.
 
 ---
 
