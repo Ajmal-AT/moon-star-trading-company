@@ -1,17 +1,26 @@
-# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
-
-# Compiled output
+# ==============================
+# Angular build output
+# ==============================
 /dist
 /tmp
 /out-tsc
 /bazel-out
 
-# Node
-/node_modules
-npm-debug.log
-yarn-error.log
+# Angular cache
+/.angular/cache
 
+# ==============================
+# Node.js
+# ==============================
+/node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================
 # IDEs and editors
+# ==============================
 .idea/
 .project
 .classpath
@@ -20,25 +29,43 @@ yarn-error.log
 .settings/
 *.sublime-workspace
 
+# ==============================
 # Visual Studio Code
+# ==============================
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
 !.vscode/mcp.json
-.history/*
+.history/
 
-# Miscellaneous
-/.angular/cache
-.sass-cache/
-/connect.lock
+# ==============================
+# Testing and coverage
+# ==============================
 /coverage
-/libpeerconnection.log
-testem.log
-/typings
-__screenshots__/
+/test-results
+/testem.log
+/__screenshots__/
 
-# System files
+# ==============================
+# Temporary files
+# ==============================
+.sass-cache/
+.connect.lock
+/libpeerconnection.log
+/typings
+
+# ==============================
+# Environment and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Operating system
+# ==============================
 .DS_Store
 Thumbs.db
+desktop.ini

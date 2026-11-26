@@ -1,0 +1,243 @@
+@if (page(); as p) {
+<main class="vehicle-page">
+
+    <!-- HERO -->
+    <section class="vehicle-hero">
+        <div class="vehicle-container">
+            <div class="hero-content">
+                <div class="hero-copy">
+                    <span class="section-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        {{ p.eyebrow }}
+                    </span>
+
+                    <h1>{{ p.title }}</h1>
+
+                    <p class="hero-description">
+                        {{ p.description }}
+                    </p>
+
+                    <div class="hero-search">
+                        <span class="search-icon" aria-hidden="true">⌕</span>
+
+                        <input #searchInput type="search" [placeholder]="p.searchPlaceholder" [value]="searchTerm()"
+                            (input)="updateSearch(searchInput.value)"
+                            aria-label="Search vehicle makes and parts categories" />
+
+                        @if (searchTerm()) {
+                        <button type="button" class="clear-search" (click)="clearSearch()" aria-label="Clear search">
+                            ×
+                        </button>
+                        }
+                    </div>
+
+                    <div class="hero-highlights">
+                        <span><i></i> Quality Parts</span>
+                        <span><i></i> Trusted Brands</span>
+                        <span><i></i> Reliable Support</span>
+                    </div>
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+                    <div class="hero-art-glow"></div>
+                    <div class="hero-art-ring ring-outer"></div>
+                    <div class="hero-art-ring ring-inner"></div>
+
+                    <div class="hero-art-card">
+                        <span class="art-label">MOON STAR</span>
+                        <div class="art-symbol">✦</div>
+                        <strong>AUTOMOTIVE</strong>
+                        <span>PARTS & ACCESSORIES</span>
+                        <div class="art-card-line"></div>
+                        <small>QUALITY · RELIABILITY · VALUE</small>
+                    </div>
+
+                    <div class="art-floating art-floating-top">
+                        <span>⚙</span>
+                        <div>
+                            <strong>QUALITY</strong>
+                            <small>Parts selection</small>
+                        </div>
+                    </div>
+
+                    <div class="art-floating art-floating-bottom">
+                        <span>✓</span>
+                        <div>
+                            <strong>RELIABLE</strong>
+                            <small>Customer support</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VEHICLE MAKES -->
+    <section class="makes-section">
+        <div class="vehicle-container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        {{ p.eyebrow }}
+                    </span>
+                    <h2>{{ p.makesTitle }}</h2>
+                    <p>{{ p.makesDescription }}</p>
+                </div>
+
+                <span class="section-count">
+                    {{ filteredMakes().length | number:'2.0' }} MAKES
+                </span>
+            </div>
+
+            @if (filteredMakes().length > 0) {
+            <div class="makes-grid">
+                @for (make of filteredMakes(); track make.id) {
+                <article class="make-card" [class.accent-red]="make.accent === 'red'"
+                    [class.accent-blue]="make.accent === 'blue'" [class.accent-slate]="make.accent === 'slate'">
+                    <!-- Full-cover vehicle image -->
+                    <div class="make-image-wrap">
+                        <div class="image-glow"></div>
+                        <div class="image-shape"></div>
+
+                        <div class="make-image-fallback">
+                            <span>{{ make.name }}</span>
+                            <small>GENUINE PARTS SUPPORT</small>
+                        </div>
+
+                        <img class="make-vehicle-image" [src]="make.image" [alt]="make.imageAlt" loading="lazy"
+                            (error)="onImageError($event)" />
+
+                        <span class="image-brand-watermark">{{ make.name }}</span>
+                    </div>
+
+                    <!-- Visible card information -->
+                    <div class="make-card-content">
+                        <div class="make-brand-label">
+                            <span class="brand-indicator"></span>
+                            VEHICLE BRAND
+                        </div>
+
+                        <h3 class="make-brand-name">{{ make.name }}</h3>
+
+                        <p class="make-description">
+                            {{ make.description }}
+                        </p>
+
+                        <button type="button" class="make-enquire" (click)="enquireMake(make)">
+                            <span>{{ p.viewParts }}</span>
+                            <span class="enquire-arrow" aria-hidden="true">↗</span>
+                        </button>
+                    </div>
+
+                    <span class="make-card-bottom-line"></span>
+                </article>
+                }
+            </div>
+            } @else {
+            <div class="empty-state compact-empty">
+                <span class="empty-icon">⌕</span>
+                <h3>{{ p.emptyTitle }}</h3>
+                <p>{{ p.emptyDescription }}</p>
+                <button type="button" (click)="clearSearch()">
+                    {{ p.clearSearch }}
+                </button>
+            </div>
+            }
+
+        </div>
+    </section>
+
+    <!-- PARTS CATEGORIES -->
+    <section class="categories-section">
+        <div class="vehicle-container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        WHAT WE OFFER
+                    </span>
+                    <h2>{{ p.categoriesTitle }}</h2>
+                    <p>{{ p.categoriesDescription }}</p>
+                </div>
+
+                <span class="section-count">
+                    {{ filteredCategories().length | number:'2.0' }} CATEGORIES
+                </span>
+            </div>
+
+            @if (filteredCategories().length > 0) {
+            <div class="categories-grid">
+                @for (category of filteredCategories(); track category.id) {
+                <article class="category-card">
+                    <div class="category-icon">
+                        <span>{{ category.icon }}</span>
+                    </div>
+
+                    <h3>{{ category.name }}</h3>
+                    <p>{{ category.description }}</p>
+
+                    <button type="button" class="category-link" (click)="enquireCategory(category)">
+                        {{ p.askPrice }}
+                        <span aria-hidden="true">→</span>
+                    </button>
+                </article>
+                }
+            </div>
+            } @else {
+            <div class="empty-state">
+                <span class="empty-icon">⌕</span>
+                <h3>{{ p.emptyTitle }}</h3>
+                <p>{{ p.emptyDescription }}</p>
+                <button type="button" (click)="clearSearch()">
+                    {{ p.clearSearch }}
+                </button>
+            </div>
+            }
+        </div>
+    </section>
+
+    <!-- PART BRANDS -->
+    <section class="brands-section">
+        <div class="vehicle-container">
+            <div class="brands-panel">
+                <div class="brands-copy">
+                    <span class="brands-kicker">OUR PARTNERS</span>
+                    <h2>{{ p.brandsTitle }}</h2>
+                    <p>{{ p.brandsDescription }}</p>
+                </div>
+
+                <div class="brands-list">
+                    @for (brand of p.partBrands; track brand) {
+                    <span class="brand-chip">{{ brand }}</span>
+                    }
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUOTE CTA -->
+    <section class="quote-section">
+        <div class="vehicle-container">
+            <div class="quote-banner">
+                <div class="quote-decoration quote-decoration-one"></div>
+                <div class="quote-decoration quote-decoration-two"></div>
+
+                <div class="quote-content">
+                    <span class="quote-kicker">MOON STAR TRADING COMPANY</span>
+                    <h2>{{ p.quoteTitle }}</h2>
+                    <p>{{ p.quoteDescription }}</p>
+                </div>
+
+                <button type="button" class="quote-button" (click)="requestQuote()">
+                    <span>{{ p.quoteButton }}</span>
+                    <span aria-hidden="true">↗</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+</main>
+}

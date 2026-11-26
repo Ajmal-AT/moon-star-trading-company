@@ -1,0 +1,200 @@
+{
+    "common": {
+        "phone": "+966570553126",
+        "phoneDisplay": "+966 57 055 3126",
+        "whatsapp": "966570553126",
+        "email": "moonstardammam@gmail.com"
+    },
+    "en": {
+        "brand": "Moon Star",
+        "tagline": "TRADING COMPANY",
+        "nav": [
+            {
+                "label": "Home",
+                "path": "/"
+            },
+            {
+                "label": "Auto Spare Parts",
+                "path": "/auto-spare-parts"
+            },
+            {
+                "label": "Vehicle Makes",
+                "path": "/vehicle-makes"
+            },
+            {
+                "label": "Safety Items",
+                "path": "/safety-items"
+            },
+            {
+                "label": "Branches",
+                "path": "/branches"
+            },
+            {
+                "label": "Contact",
+                "path": "/contact"
+            }
+        ],
+        "searchLabel": "Search",
+        "callLabel": "Call us",
+        "whatsappLabel": "Chat on WhatsApp",
+        "whatsappGreeting": "Hello Moon Star, I need a quote.",
+        "footer": {
+            "description": "Your trusted partner for automotive spare parts and safety solutions in Saudi Arabia.",
+            "quickLinksTitle": "Quick Links",
+            "productsTitle": "Our Products",
+            "contactTitle": "Get in Touch",
+            "ctaTitle": "Looking for the right parts?",
+            "ctaDescription": "Talk to our team for product details, availability and competitive quotations.",
+            "ctaButton": "Contact Our Team",
+            "homeLabel": "Home",
+            "autoPartsLabel": "Auto Spare Parts",
+            "vehicleMakesLabel": "Vehicle Makes",
+            "safetyItemsLabel": "Safety Items",
+            "branchesLabel": "Our Branches",
+            "contactLabel": "Contact Us",
+            "copyright": "All rights reserved.",
+            "madeWith": "Quality products. Reliable service.",
+            "locationLabel": "Dammam, Saudi Arabia",
+            "phoneLabel": "Call Us",
+            "emailLabel": "Email Us",
+            "whatsappLabel": "WhatsApp",
+            "backToTop": "Back to top",
+            "links": [
+                {
+                    "label": "Home",
+                    "path": "/"
+                },
+                {
+                    "label": "Auto Spare Parts",
+                    "path": "/auto-spare-parts"
+                },
+                {
+                    "label": "Vehicle Makes",
+                    "path": "/vehicle-makes"
+                },
+                {
+                    "label": "Safety Items",
+                    "path": "/safety-items"
+                },
+                {
+                    "label": "Branches",
+                    "path": "/branches"
+                },
+                {
+                    "label": "Contact Us",
+                    "path": "/contact"
+                }
+            ],
+            "productLinks": [
+                {
+                    "label": "Automotive Spare Parts",
+                    "path": "/auto-spare-parts"
+                },
+                {
+                    "label": "Vehicle Brands",
+                    "path": "/vehicle-makes"
+                },
+                {
+                    "label": "Safety Equipment",
+                    "path": "/safety-items"
+                }
+            ]
+        }
+    },
+    "ar": {
+        "brand": "مون ستار",
+        "tagline": "للتجارة",
+        "nav": [
+            {
+                "label": "الرئيسية",
+                "path": "/"
+            },
+            {
+                "label": "قطع غيار السيارات",
+                "path": "/auto-spare-parts"
+            },
+            {
+                "label": "ماركات المركبات",
+                "path": "/vehicle-makes"
+            },
+            {
+                "label": "معدات السلامة",
+                "path": "/safety-items"
+            },
+            {
+                "label": "الفروع",
+                "path": "/branches"
+            },
+            {
+                "label": "اتصل بنا",
+                "path": "/contact"
+            }
+        ],
+        "searchLabel": "بحث",
+        "callLabel": "اتصل بنا",
+        "whatsappLabel": "تواصل عبر واتساب",
+        "whatsappGreeting": "مرحباً مون ستار، أحتاج إلى عرض سعر.",
+        "footer": {
+            "description": "شريككم الموثوق لقطع غيار السيارات وحلول معدات السلامة في المملكة العربية السعودية.",
+            "quickLinksTitle": "روابط سريعة",
+            "productsTitle": "منتجاتنا",
+            "contactTitle": "تواصل معنا",
+            "ctaTitle": "هل تبحث عن قطع الغيار المناسبة؟",
+            "ctaDescription": "تواصل مع فريقنا لمعرفة تفاصيل المنتجات والتوفر والحصول على عروض أسعار تنافسية.",
+            "ctaButton": "تواصل مع فريقنا",
+            "homeLabel": "الرئيسية",
+            "autoPartsLabel": "قطع غيار السيارات",
+            "vehicleMakesLabel": "ماركات المركبات",
+            "safetyItemsLabel": "معدات السلامة",
+            "branchesLabel": "فروعنا",
+            "contactLabel": "اتصل بنا",
+            "copyright": "جميع الحقوق محفوظة.",
+            "madeWith": "منتجات عالية الجودة. خدمة موثوقة.",
+            "locationLabel": "الدمام، المملكة العربية السعودية",
+            "phoneLabel": "اتصل بنا",
+            "emailLabel": "راسلنا",
+            "whatsappLabel": "واتساب",
+            "backToTop": "العودة للأعلى",
+            "links": [
+                {
+                    "label": "الرئيسية",
+                    "path": "/"
+                },
+                {
+                    "label": "قطع غيار السيارات",
+                    "path": "/auto-spare-parts"
+                },
+                {
+                    "label": "ماركات المركبات",
+                    "path": "/vehicle-makes"
+                },
+                {
+                    "label": "معدات السلامة",
+                    "path": "/safety-items"
+                },
+                {
+                    "label": "الفروع",
+                    "path": "/branches"
+                },
+                {
+                    "label": "اتصل بنا",
+                    "path": "/contact"
+                }
+            ],
+            "productLinks": [
+                {
+                    "label": "قطع غيار السيارات",
+                    "path": "/auto-spare-parts"
+                },
+                {
+                    "label": "ماركات المركبات",
+                    "path": "/vehicle-makes"
+                },
+                {
+                    "label": "معدات السلامة",
+                    "path": "/safety-items"
+                }
+            ]
+        }
+    }
+}

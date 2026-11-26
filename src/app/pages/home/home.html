@@ -1,0 +1,301 @@
+@if (home(); as h) {
+
+<!-- =========================
+       HERO SECTION
+  ========================== -->
+
+<section class="home-hero">
+
+    <div class="hero-container">
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+
+            <p class="hero-eyebrow">
+                {{ h.hero.eyebrow }}
+            </p>
+
+            <h1 class="hero-title">
+
+                {{ h.hero.titleFirst }}
+
+                <br />
+
+                {{ h.hero.titleSecond }}
+
+                @if (h.hero.titleHighlight) {
+                <span class="hero-highlight">
+                    {{ h.hero.titleHighlight }}
+                </span>
+                }
+
+            </h1>
+
+            <p class="hero-subtitle">
+                {{ h.hero.subtitle }}
+            </p>
+
+            <!-- Search Form -->
+            <form class="hero-search" (submit)="onSearch($event)">
+
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" class="search-icon" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.35-4.35" />
+                </svg>
+
+                <input type="search" [value]="searchText()" (input)="searchText.set($any($event.target).value)"
+                    [placeholder]="h.hero.searchPlaceholder" aria-label="Search automobile spare parts" />
+
+                <button type="submit">
+                    {{ h.hero.searchButton }}
+                </button>
+
+            </form>
+
+            <p class="hero-search-hint">
+                {{ h.hero.searchHint }}
+            </p>
+
+            <!-- Hero Features -->
+            <div class="hero-features">
+
+                @for (feature of h.features; track feature.title) {
+
+                <div class="hero-feature">
+
+                    <span class="feature-icon">
+                        {{ feature.icon }}
+                    </span>
+
+                    <span class="feature-title">
+                        {{ feature.title }}
+                    </span>
+
+                </div>
+
+                }
+
+            </div>
+
+        </div>
+
+        <!-- Premium Automotive Hero Visual -->
+        <div class="hero-visual">
+
+            <div class="hero-image-wrapper">
+
+                <!-- Decorative background -->
+                <div class="hero-glow"></div>
+                <div class="hero-orbit hero-orbit-one"></div>
+                <div class="hero-orbit hero-orbit-two"></div>
+
+                @if (!heroImageFailed()) {
+
+                <img [src]="h.heroImage" [alt]="h.hero.imageAlt" class="hero-image" fetchpriority="high"
+                    (error)="heroImageFailed.set(true)" />
+
+                } @else {
+
+                <div class="hero-image-fallback">
+                    <span class="fallback-car">🚘</span>
+
+                    <div class="fallback-parts">
+                        <span>⚙️</span>
+                        <span>🛑</span>
+                        <span>🔋</span>
+                        <span>🛢️</span>
+                        <span>🔧</span>
+                    </div>
+
+                    <p>MOON STAR AUTOMOBILE</p>
+                    <span>Genuine Spare Parts</span>
+                </div>
+
+                }
+
+                <!-- Experience Badge -->
+                <div class="hero-floating-badge experience-badge">
+                    <div class="badge-icon">🏆</div>
+                    <div>
+                        <strong>22+ Years</strong>
+                        <span>Industry Experience</span>
+                    </div>
+                </div>
+
+                <!-- Quality Badge -->
+                <div class="hero-floating-badge quality-badge">
+                    <span class="quality-check">✓</span>
+                    <div>
+                        <strong>Genuine Parts</strong>
+                        <span>Quality You Can Trust</span>
+                    </div>
+                </div>
+
+                <!-- Bottom Image Label -->
+                <div class="hero-image-caption">
+                    <span class="caption-dot"></span>
+                    <span>YOUR TRUSTED AUTOMOTIVE PARTNER</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =========================
+       PRODUCT CATEGORIES
+  ========================== -->
+
+<section class="categories-section">
+
+    <div class="categories-container">
+
+        <div class="section-heading">
+
+            <p class="section-eyebrow">
+                OUR PRODUCTS
+            </p>
+
+            <h2>
+                {{ h.categoriesTitle }}
+            </h2>
+
+            <p>
+                {{ h.categoriesSubtitle }}
+            </p>
+
+        </div>
+
+        <div class="categories-grid">
+
+            @for (category of h.categories; track category.id) {
+
+            <a [routerLink]="category.route" class="category-card" [class.category-highlight]="category.highlight">
+
+                <div class="category-icon">
+                    {{ category.icon }}
+                </div>
+
+                <h3>
+                    {{ category.name }}
+                </h3>
+
+                <span class="category-arrow">→</span>
+
+            </a>
+
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+       ABOUT / WHY MOON STAR
+  ========================== -->
+
+<section class="about-section">
+
+    <div class="about-container">
+
+        <div class="about-heading">
+
+            <p class="section-eyebrow">
+                {{ h.about.eyebrow }}
+            </p>
+
+            <h2>
+                {{ h.about.title }}
+            </h2>
+
+            <p class="about-description">
+                {{ h.about.description }}
+            </p>
+
+        </div>
+
+        <!-- Benefits -->
+        <div class="benefits-grid">
+
+            @for (benefit of h.benefits; track benefit.title) {
+
+            <article class="benefit-card">
+
+                <div class="benefit-icon">
+                    {{ benefit.icon }}
+                </div>
+
+                <h3>
+                    {{ benefit.title }}
+                </h3>
+
+                <p>
+                    {{ benefit.description }}
+                </p>
+
+            </article>
+
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+       WHATSAPP CTA
+  ========================== -->
+
+<section class="cta-section">
+
+    <div class="cta-container">
+
+        <div class="cta-content">
+
+            <p class="cta-eyebrow">
+                {{ h.cta.eyebrow }}
+            </p>
+
+            <h2>
+                {{ h.cta.title }}
+            </h2>
+
+            <p>
+                {{ h.cta.description }}
+            </p>
+
+        </div>
+
+        <button type="button" class="cta-button" (click)="openWhatsApp()">
+
+            <span class="whatsapp-icon">◉</span>
+
+            {{ h.cta.button }}
+
+            <span>→</span>
+
+        </button>
+
+    </div>
+
+</section>
+
+} @else {
+
+<!-- Loading State -->
+
+<div class="home-loading">
+    <div class="loading-spinner"></div>
+    <p>Loading Moon Star Automobile...</p>
+</div>
+
+}

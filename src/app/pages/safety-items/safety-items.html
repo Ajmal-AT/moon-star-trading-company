@@ -1,0 +1,278 @@
+@if (page(); as p) {
+<main class="safety-page">
+
+    <!-- HERO SECTION -->
+    <section class="safety-hero">
+        <div class="safety-container">
+
+            <div class="hero-layout">
+
+                <!-- HERO CONTENT -->
+                <div class="hero-copy">
+
+                    <span class="safety-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        {{ p.eyebrow }}
+                    </span>
+
+                    <h1>
+                        {{ p.title }}
+                        <span>{{ p.titleAccent }}</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        {{ p.description }}
+                    </p>
+
+                    <!-- SEARCH -->
+                    <div class="safety-search">
+                        <span class="search-icon">⌕</span>
+
+                        <input #searchInput type="search" [placeholder]="p.searchPlaceholder" [value]="searchTerm()"
+                            (input)="updateSearch(searchInput.value)" aria-label="Search safety categories" />
+
+                        @if (searchTerm()) {
+                        <button type="button" class="search-clear" (click)="clearSearch()" aria-label="Clear search">
+                            ×
+                        </button>
+                        }
+
+                        <button type="button" class="search-button">
+                            {{ p.searchButton }}
+                        </button>
+                    </div>
+
+                    <p class="search-hint">
+                        {{ p.searchHint }}
+                    </p>
+
+                    <!-- BENEFITS -->
+                    <div class="hero-benefits">
+                        @for (item of p.highlights; track item.label) {
+                        <div class="benefit-item">
+                            <span class="benefit-icon">
+                                @switch (item.icon) {
+                                @case ('shield') { <span>✓</span> }
+                                @case ('truck') { <span>⇢</span> }
+                                @case ('box') { <span>◇</span> }
+                                @default { <span>◎</span> }
+                                }
+                            </span>
+
+                            <strong>{{ item.label }}</strong>
+                        </div>
+                        }
+                    </div>
+
+                </div>
+
+                <!-- HERO IMAGE -->
+                <div class="hero-visual">
+
+                    <div class="hero-glow"></div>
+
+                    <div class="hero-image-frame">
+                        <img [src]="p.heroImage" [alt]="p.heroImageAlt" fetchpriority="high"
+                            (error)="onHeroImageError($event)" />
+
+                        <div class="image-caption">
+                            <span class="caption-dot"></span>
+                            {{ p.imageCaption }}
+                        </div>
+                    </div>
+
+                    <!-- FLOATING CARD 1 -->
+                    <div class="floating-card floating-card-top">
+                        <span class="floating-icon">✓</span>
+
+                        <div>
+                            <strong>{{ p.heroTagTitle }}</strong>
+                            <small>{{ p.heroTagDescription }}</small>
+                        </div>
+                    </div>
+
+                    <!-- FLOATING CARD 2 -->
+                    <div class="floating-card floating-card-bottom">
+                        <span class="floating-icon">✦</span>
+
+                        <div>
+                            <strong>{{ p.heroTagBottomTitle }}</strong>
+                            <small>{{ p.heroTagBottomDescription }}</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- QUICK CATEGORY NAVIGATION -->
+            <div class="quick-categories">
+                @for (category of p.categories; track category.id) {
+                <button type="button" class="quick-category" (click)="selectCategory(category.id)">
+                    <span class="quick-icon">
+                        {{ category.icon }}
+                    </span>
+
+                    <span class="quick-label">
+                        {{ category.name }}
+                    </span>
+                </button>
+                }
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section class="safety-catalogue" id="safety-categories">
+        <div class="safety-container">
+
+            <div class="catalogue-heading">
+
+                <div class="catalogue-title">
+                    <span class="safety-eyebrow dark-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        {{ p.sectionEyebrow }}
+                    </span>
+
+                    <h2>{{ p.categoriesTitle }}</h2>
+
+                    <p>{{ p.categoriesDescription }}</p>
+                </div>
+
+                <div class="category-count">
+                    {{ categoryCount() }}
+                    <span> CATEGORIES</span>
+                </div>
+
+            </div>
+
+            <!-- CATEGORY CARDS -->
+            @if (filteredCategories().length > 0) {
+
+            <div class="safety-category-grid">
+
+                @for (category of filteredCategories(); track category.id; let i = $index) {
+
+                <article class="safety-category-card">
+
+                    <div class="category-card-header">
+
+                        <span class="category-icon">
+                            {{ category.icon }}
+                        </span>
+
+                        <span class="category-number">
+                            {{ (i + 1).toString().padStart(2, '0') }}
+                        </span>
+
+                    </div>
+
+                    <h3>{{ category.name }}</h3>
+
+                    <p>{{ category.description }}</p>
+
+                    <button type="button" class="category-enquiry" (click)="enquireCategory(category)">
+                        {{ p.askPrice }}
+                        <span>↗</span>
+                    </button>
+
+                </article>
+
+                }
+
+            </div>
+
+            } @else {
+
+            <!-- EMPTY STATE -->
+            <div class="empty-state">
+
+                <div class="empty-icon">⌕</div>
+
+                <h3>{{ p.emptyTitle }}</h3>
+
+                <p>{{ p.emptyDescription }}</p>
+
+                <button type="button" (click)="clearSearch()">
+                    {{ p.clearSearch }}
+                </button>
+
+            </div>
+
+            }
+
+        </div>
+    </section>
+
+    <!-- BRANDS SECTION -->
+    <section class="safety-brands">
+        <div class="safety-container">
+
+            <div class="brands-panel">
+
+                <div class="brands-content">
+
+                    <span class="brands-eyebrow">
+                        {{ p.brandsEyebrow }}
+                    </span>
+
+                    <h2>{{ p.brandsTitle }}</h2>
+
+                    <p>{{ p.brandsDescription }}</p>
+
+                </div>
+
+                <div class="brands-list">
+                    @for (brand of p.brands; track brand) {
+                    <span class="brand-pill">
+                        {{ brand }}
+                    </span>
+                    }
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- QUOTATION CTA -->
+    <section class="safety-quote-section">
+        <div class="safety-container">
+
+            <div class="safety-quote-banner">
+
+                <div class="quote-decoration quote-decoration-one"></div>
+                <div class="quote-decoration quote-decoration-two"></div>
+
+                <div class="quote-content">
+
+                    <span class="quote-eyebrow">
+                        {{ p.quoteEyebrow }}
+                    </span>
+
+                    <h2>{{ p.quoteTitle }}</h2>
+
+                    <p>{{ p.quoteDescription }}</p>
+
+                </div>
+
+                <button type="button" class="quote-button" (click)="requestQuote()">
+                    {{ p.quoteButton }}
+                    <span>↗</span>
+                </button>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+} @else {
+
+<section class="safety-loading">
+    <div class="loading-spinner"></div>
+    <p>Loading safety products...</p>
+</section>
+
+}

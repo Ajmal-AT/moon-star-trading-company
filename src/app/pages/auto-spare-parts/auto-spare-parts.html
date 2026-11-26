@@ -1,0 +1,265 @@
+@if (page(); as p) {
+<section class="parts-page">
+    <div class="parts-container">
+
+        <!-- HERO SECTION -->
+        <section class="parts-hero">
+
+            <div class="hero-content">
+                <span class="eyebrow">{{ p.eyebrow }}</span>
+
+                <h1>{{ p.title }}</h1>
+
+                <p class="hero-description">
+                    {{ p.description }}
+                </p>
+
+                <!-- SEARCH -->
+                <div class="hero-search">
+                    <span class="search-icon">⌕</span>
+
+                    <input #searchInput type="search" [placeholder]="p.searchPlaceholder"
+                        (input)="search(searchInput.value)" aria-label="Search automobile spare parts" />
+
+                    <button type="button" (click)="search(searchInput.value)">
+                        {{ p.searchButton }}
+                    </button>
+                </div>
+
+                <p class="search-note">
+                    Search by product name, OEM number or vehicle model.
+                </p>
+
+                <!-- SUPPORTED BRANDS -->
+                <div class="supported-brands">
+                    <span class="brand-heading">{{ p.brandsTitle }}</span>
+
+                    <div class="brand-list">
+                        @for (brand of p.brands; track brand) {
+                        <span class="brand-item">{{ brand }}</span>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <!-- PREMIUM HERO VISUAL -->
+            <div class="hero-visual">
+
+                <div class="hero-glow"></div>
+                <div class="hero-ring ring-one"></div>
+                <div class="hero-ring ring-two"></div>
+
+                <div class="hero-image-card">
+
+                    <div class="visual-top-label">
+                        <span class="status-dot"></span>
+                        PREMIUM AUTOMOTIVE COLLECTION
+                    </div>
+
+                    <div class="vehicle-illustration">
+                        <span>🚘</span>
+                    </div>
+
+                    <div class="hero-image-title">
+                        <span>MOON STAR</span>
+                        <strong>AUTOMOTIVE PARTS</strong>
+                        <small>QUALITY • RELIABILITY • VALUE</small>
+                    </div>
+
+                    <div class="visual-bottom">
+                        <span>GENUINE QUALITY</span>
+                        <span class="visual-divider"></span>
+                        <span>TRUSTED SERVICE</span>
+                    </div>
+
+                </div>
+
+                <!-- FLOATING CARDS -->
+                <div class="floating-part floating-one">
+                    <span class="floating-icon">⚙️</span>
+                    <div>
+                        <strong>ENGINE PARTS</strong>
+                        <small>Performance</small>
+                    </div>
+                </div>
+
+                <div class="floating-part floating-two">
+                    <span class="floating-icon">🛑</span>
+                    <div>
+                        <strong>BRAKE SYSTEM</strong>
+                        <small>Safety first</small>
+                    </div>
+                </div>
+
+                <div class="floating-part floating-three">
+                    <span class="floating-icon">🔋</span>
+                    <div>
+                        <strong>BATTERIES</strong>
+                        <small>Reliable power</small>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CATEGORY SECTION -->
+        <section class="categories-section">
+
+            <div class="category-header">
+                <div>
+                    <span class="eyebrow">BROWSE BY CATEGORY</span>
+                    <h2>Find the right parts</h2>
+                    <p>Explore our range of automobile spare parts.</p>
+                </div>
+
+                <span class="category-count">
+                    {{ p.categories.length + 1 }} Categories
+                </span>
+            </div>
+
+            <div class="categories-grid">
+
+                <button type="button" class="category-card" [class.category-active]="selectedCategory() === 'all'"
+                    (click)="selectCategory('all')">
+
+                    <span class="category-icon">✦</span>
+                    <span>{{ p.allLabel }}</span>
+                </button>
+
+                @for (category of p.categories; track category.id) {
+                <button type="button" class="category-card" [class.category-active]="selectedCategory() === category.id"
+                    (click)="selectCategory(category.id)">
+
+                    <span class="category-icon">{{ category.icon }}</span>
+                    <span>{{ category.name }}</span>
+                </button>
+                }
+
+            </div>
+        </section>
+
+        <!-- PRODUCT CATALOGUE -->
+        <section class="catalogue-section" id="spare-parts">
+
+            <div class="catalogue-heading">
+                <div class="catalogue-title">
+                    <span class="eyebrow">OUR PRODUCT RANGE</span>
+                    <h2>{{ p.partsTitle }}</h2>
+                    <p>{{ p.partsDescription }}</p>
+                </div>
+
+                <div class="product-count">
+                    <strong>{{ filteredParts().length }}</strong>
+                    <span>Products found</span>
+                </div>
+            </div>
+
+            <!-- PRODUCTS -->
+            @if (filteredParts().length > 0) {
+
+            <div class="products-grid">
+
+                @for (part of filteredParts(); track part.id) {
+
+                <article class="product-card">
+
+                    <!-- PRODUCT IMAGE -->
+                    <div class="product-image">
+
+                        @if (part.featured) {
+                        <span class="featured-badge">POPULAR</span>
+                        }
+
+                        <span class="product-emoji">
+                            {{ part.icon }}
+                        </span>
+
+                        <span class="product-code">
+                            {{ part.oem }}
+                        </span>
+
+                    </div>
+
+                    <!-- PRODUCT DETAILS -->
+                    <div class="product-content">
+
+                        <span class="product-category">
+                            {{ part.category }}
+                        </span>
+
+                        <h3>{{ part.name }}</h3>
+
+                        <p class="product-description">
+                            {{ part.description }}
+                        </p>
+
+                        <div class="vehicle-info">
+                            <span>Compatible vehicles</span>
+                            <strong>{{ part.vehicle }}</strong>
+                        </div>
+
+                        <!-- WHATSAPP ENQUIRY -->
+                        <button type="button" class="enquiry-button" (click)="enquire(part)">
+
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.6 5.96L0 24l6.27-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.57 0 11.92-5.35 11.92-11.93 0-3.18-1.24-6.18-3.48-8.43ZM12.08 21.8a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.72.98.99-3.63-.23-.37a9.87 9.87 0 0 1-1.52-5.25c0-5.47 4.45-9.92 9.91-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.01c0 5.47-4.45 9.92-9.93 9.92Z" />
+                            </svg>
+
+                            {{ p.enquireLabel }}
+                            <span class="enquiry-arrow">→</span>
+                        </button>
+
+                    </div>
+                </article>
+
+                }
+            </div>
+
+            } @else {
+
+            <!-- EMPTY STATE -->
+            <div class="empty-state">
+                <span class="empty-icon">⌕</span>
+                <h3>{{ p.noResults }}</h3>
+                <p>
+                    Try another product name, OEM number or category.
+                </p>
+
+                <button type="button" (click)="search(''); selectCategory('all')">
+                    {{ p.allLabel }}
+                </button>
+            </div>
+
+            }
+
+        </section>
+
+        <!-- QUOTATION BANNER -->
+        <section class="quote-banner">
+
+            <div class="quote-icon">📦</div>
+
+            <div class="quote-content">
+                <span class="eyebrow">NEED SOMETHING ELSE?</span>
+                <h2>{{ p.quoteTitle }}</h2>
+                <p>{{ p.quoteDescription }}</p>
+            </div>
+
+            <button type="button" class="quote-button" (click)="requestQuote()">
+
+                {{ p.quoteButton }}
+                <span>→</span>
+            </button>
+
+        </section>
+
+        <!-- AVAILABILITY NOTE -->
+        <p class="availability-note">
+            <span>✓</span>
+            {{ p.availabilityNote }}
+        </p>
+
+    </div>
+</section>
+}
