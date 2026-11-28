@@ -2,7 +2,7 @@
     "common": {
         "experienceYears": 22,
         "location": "Dammam",
-        "heroImage": "/images/automotive-hero.png"
+        "heroImage": "images/automotive-hero.png"
     },
     "en": {
         "hero": {
