@@ -1,58 +1,43 @@
-
-name: Deploy Angular Application to GitHub Pages
+name: Deploy to GitHub Pages
 
 on:
   push:
-    branches:
-      - main
-  workflow_dispatch:
+    branches: [main]
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
 
-      - name: Install Dependencies
-        run: npm ci
+      - run: npm ci
 
-      - name: Build Angular Application
+      - name: Build
         run: npm run build -- --configuration production --base-href /moonstartrading/
 
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
+      - name: Create 404.html for SPA routing
+        run: cp dist/moon-star-automobile/browser/index.html dist/moon-star-automobile/browser/404.html
 
-      - name: Upload Angular Build
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/moon-star-automobile/browser
 
   deploy:
+    needs: build
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
-    runs-on: ubuntu-latest
-    needs: build
-
     steps:
-      - name: Deploy Application
-        id: deployment
+      - id: deployment
         uses: actions/deploy-pages@v4
