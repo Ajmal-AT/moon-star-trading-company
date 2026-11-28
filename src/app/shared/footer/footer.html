@@ -175,21 +175,35 @@
         </div>
 
         <!-- Copyright -->
+
+
+        <!-- Footer Bottom -->
         <div class="footer-bottom">
 
+            <!-- Developer Credit -->
+            <div class="developer-credit">
+                <span class="developer-label">Designed & Developed by</span>
+
+                <a href="https://linktr.ee/ajmal_at" target="_blank" rel="noopener noreferrer" class="developer-name">
+
+                    NAD Innovations
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+            </div>
+
+            <!-- Copyright -->
             <p class="copyright">
                 © {{ currentYear }} {{ s.brand }}.
                 {{ f.copyright }}
             </p>
 
-            <p class="footer-note">
-                {{ f.madeWith }}
-            </p>
-
+            <!-- Back to Top -->
             <button type="button" class="back-to-top" (click)="scrollToTop()">
 
                 {{ f.backToTop }}
                 <i class="fa-solid fa-arrow-up"></i>
+
             </button>
 
         </div>
