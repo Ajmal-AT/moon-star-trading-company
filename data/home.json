@@ -1,0 +1,295 @@
+{
+    "common": {
+        "experienceYears": 22,
+        "location": "Dammam",
+        "heroImage": "images/automotive-hero.png"
+    },
+    "en": {
+        "hero": {
+            "eyebrow": "22 YEARS IN AUTO SPARE PARTS · DAMMAM",
+            "titleFirst": "Automobile",
+            "titleSecond": "Spare",
+            "titleHighlight": "Parts",
+            "subtitle": "Genuine Parts  •  Wide Range  •  Best Price",
+            "searchPlaceholder": "Search by part name, OEM no. or vehicle model...",
+            "searchButton": "Search",
+            "searchHint": "We reply on WhatsApp with price and availability.",
+            "imageAlt": "Automotive spare parts including a car, brakes, filters and engine components"
+        },
+        "features": [
+            {
+                "icon": "🏅",
+                "title": "Genuine Parts",
+                "description": "Quality products"
+            },
+            {
+                "icon": "🚚",
+                "title": "Fast Delivery",
+                "description": "Reliable service"
+            },
+            {
+                "icon": "📦",
+                "title": "Wide Selection",
+                "description": "Multiple categories"
+            },
+            {
+                "icon": "🛡️",
+                "title": "Reliable Quality",
+                "description": "Products you can trust"
+            }
+        ],
+        "categoriesTitle": "Explore Our Categories",
+        "categoriesSubtitle": "Find the right parts and equipment for your needs.",
+        "categories": [
+            {
+                "id": "engine",
+                "icon": "🔧",
+                "name": "Engine Parts",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "brakes",
+                "icon": "🛑",
+                "name": "Brake System",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "filters",
+                "icon": "🛢️",
+                "name": "Filters & Oils",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "suspension",
+                "icon": "⚙️",
+                "name": "Suspension & Steering",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "electrical",
+                "icon": "🔋",
+                "name": "Electrical & Batteries",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "belts",
+                "icon": "🔩",
+                "name": "Belts & Chains",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "lubricants",
+                "icon": "🛢️",
+                "name": "Lubricants",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "transmission",
+                "icon": "⚙️",
+                "name": "Transmission",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "cooling",
+                "icon": "❄️",
+                "name": "AC & Cooling",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "lighting",
+                "icon": "💡",
+                "name": "Body & Lighting",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "safety",
+                "icon": "🦺",
+                "name": "Safety Items",
+                "route": "/safety-items",
+                "highlight": true
+            }
+        ],
+        "about": {
+            "eyebrow": "WHY MOON STAR",
+            "title": "One supplier for your vehicles and your people.",
+            "description": "Moon Star Trading Company brings over 22 years of experience in automobile spare parts trading. From our base in Dammam we supply workshops, fleet owners, contractors and individual customers, and now provide safety equipment through our second division."
+        },
+        "benefits": [
+            {
+                "icon": "🏆",
+                "title": "22 years of experience",
+                "description": "More than two decades in auto spare parts — we know the parts, the vehicles and the market."
+            },
+            {
+                "icon": "✓",
+                "title": "Quality you can trust",
+                "description": "Genuine, OEM and certified products sourced from known manufacturers."
+            },
+            {
+                "icon": "📦",
+                "title": "Wholesale & retail",
+                "description": "Single items for walk-in customers, bulk pricing for companies and contractors."
+            },
+            {
+                "icon": "💬",
+                "title": "Quick quotes on WhatsApp",
+                "description": "Send a part number or a photo and get price and availability back fast."
+            },
+            {
+                "icon": "🚚",
+                "title": "Delivery",
+                "description": "Contact our team for delivery areas, availability and timing."
+            }
+        ],
+        "cta": {
+            "eyebrow": "NEED A SPARE PART?",
+            "title": "Let us help you find the right part.",
+            "description": "Share your part number, OEM code or vehicle details with our team.",
+            "button": "Contact us on WhatsApp"
+        }
+    },
+    "ar": {
+        "hero": {
+            "eyebrow": "22 عاماً في قطع غيار السيارات · الدمام",
+            "titleFirst": "قطع غيار",
+            "titleSecond": "السيارات",
+            "titleHighlight": "",
+            "subtitle": "قطع أصلية • تشكيلة واسعة • أفضل الأسعار",
+            "searchPlaceholder": "ابحث باسم القطعة أو رقم OEM أو موديل السيارة...",
+            "searchButton": "بحث",
+            "searchHint": "نرد عبر واتساب بالسعر والتوفر.",
+            "imageAlt": "قطع غيار السيارات ومكوناتها"
+        },
+        "features": [
+            {
+                "icon": "🏅",
+                "title": "قطع أصلية",
+                "description": "منتجات عالية الجودة"
+            },
+            {
+                "icon": "🚚",
+                "title": "توصيل سريع",
+                "description": "خدمة موثوقة"
+            },
+            {
+                "icon": "📦",
+                "title": "تشكيلة واسعة",
+                "description": "فئات متعددة"
+            },
+            {
+                "icon": "🛡️",
+                "title": "جودة موثوقة",
+                "description": "منتجات يمكنك الوثوق بها"
+            }
+        ],
+        "categoriesTitle": "اكتشف فئات منتجاتنا",
+        "categoriesSubtitle": "اعثر على قطع الغيار ومعدات السلامة المناسبة.",
+        "categories": [
+            {
+                "id": "engine",
+                "icon": "🔧",
+                "name": "قطع المحرك",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "brakes",
+                "icon": "🛑",
+                "name": "نظام الفرامل",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "filters",
+                "icon": "🛢️",
+                "name": "الفلاتر والزيوت",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "suspension",
+                "icon": "⚙️",
+                "name": "التعليق والتوجيه",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "electrical",
+                "icon": "🔋",
+                "name": "الكهرباء والبطاريات",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "belts",
+                "icon": "🔩",
+                "name": "الأحزمة والسلاسل",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "lubricants",
+                "icon": "🛢️",
+                "name": "مواد التشحيم",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "transmission",
+                "icon": "⚙️",
+                "name": "ناقل الحركة",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "cooling",
+                "icon": "❄️",
+                "name": "التكييف والتبريد",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "lighting",
+                "icon": "💡",
+                "name": "الإضاءة والهيكل",
+                "route": "/auto-spare-parts"
+            },
+            {
+                "id": "safety",
+                "icon": "🦺",
+                "name": "معدات السلامة",
+                "route": "/safety-items",
+                "highlight": true
+            }
+        ],
+        "about": {
+            "eyebrow": "لماذا مون ستار",
+            "title": "مورد واحد لسياراتكم واحتياجاتكم.",
+            "description": "تتمتع شركة مون ستار التجارية بخبرة تزيد عن 22 عاماً في تجارة قطع غيار السيارات. من مقرنا في الدمام، نخدم الورش وأصحاب الأساطيل والمقاولين والعملاء الأفراد، ونوفر أيضاً معدات السلامة من خلال قسمنا الثاني."
+        },
+        "benefits": [
+            {
+                "icon": "🏆",
+                "title": "22 عاماً من الخبرة",
+                "description": "أكثر من عقدين من الخبرة في قطع غيار السيارات."
+            },
+            {
+                "icon": "✓",
+                "title": "جودة يمكنك الوثوق بها",
+                "description": "منتجات أصلية ومن الشركات المصنعة المعروفة."
+            },
+            {
+                "icon": "📦",
+                "title": "بيع بالجملة والتجزئة",
+                "description": "نوفر احتياجات الأفراد والشركات والمقاولين."
+            },
+            {
+                "icon": "💬",
+                "title": "عروض أسعار سريعة عبر واتساب",
+                "description": "أرسل رقم القطعة أو صورتها لمعرفة السعر والتوفر."
+            },
+            {
+                "icon": "🚚",
+                "title": "التوصيل",
+                "description": "تواصل معنا لمعرفة مناطق التوصيل والمواعيد."
+            }
+        ],
+        "cta": {
+            "eyebrow": "هل تحتاج إلى قطعة غيار؟",
+            "title": "دعنا نساعدك في العثور على القطعة المناسبة.",
+            "description": "شارك رقم القطعة أو رمز OEM أو تفاصيل السيارة مع فريقنا.",
+            "button": "تواصل معنا عبر واتساب"
+        }
+    }
+}

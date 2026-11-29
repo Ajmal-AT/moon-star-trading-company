@@ -1,0 +1,277 @@
+{
+    "common": {
+        "whatsapp": "966570553126"
+    },
+    "en": {
+        "eyebrow": "OUR VEHICLE RANGE",
+        "title": "Vehicle Makes We Supply",
+        "description": "Explore genuine and quality replacement parts for leading commercial and passenger vehicle brands.",
+        "searchPlaceholder": "Search vehicle makes or parts categories...",
+        "makesTitle": "MAKES WE SUPPLY",
+        "makesDescription": "Parts support for trusted vehicle manufacturers.",
+        "categoriesTitle": "SPARE PARTS CATEGORIES",
+        "categoriesDescription": "A wide range of components to support your vehicle's performance, safety and reliability.",
+        "askPrice": "Ask for price",
+        "viewParts": "Enquire now",
+        "brandsTitle": "PART BRANDS WE SUPPLY",
+        "brandsDescription": "Quality parts from trusted manufacturers and genuine OEM sources.",
+        "oemLabel": "Genuine OEM",
+        "quoteTitle": "Looking for a specific spare part?",
+        "quoteDescription": "Share your vehicle model or part number with our team. We will help you check availability and pricing.",
+        "quoteButton": "Request a Quote",
+        "emptyTitle": "No matching results",
+        "emptyDescription": "Try another vehicle make or category.",
+        "clearSearch": "Clear search",
+        "whatsappGreeting": "Hello Moon Star Team, I would like to enquire about automobile spare parts.",
+        "makes": [
+            {
+                "id": "isuzu",
+                "name": "ISUZU",
+                "description": "Trucks & pickups",
+                "accent": "red",
+                "image": "images/vehicle-makes/isuzu-truck.png",
+                "imageAlt": "Isuzu commercial truck"
+            },
+            {
+                "id": "fuso",
+                "name": "FUSO",
+                "description": "Mitsubishi Fuso trucks",
+                "accent": "blue",
+                "image": "images/vehicle-makes/fuso-truck.png",
+                "imageAlt": "Mitsubishi Fuso commercial truck"
+            },
+            {
+                "id": "mitsubishi",
+                "name": "MITSUBISHI",
+                "description": "Pickups & cars",
+                "accent": "slate",
+                "image": "images/vehicle-makes/mitsubishi-pickup.png",
+                "imageAlt": "Mitsubishi pickup"
+            },
+            {
+                "id": "mazda",
+                "name": "MAZDA",
+                "description": "Pickups & cars",
+                "accent": "blue",
+                "image": "images/vehicle-makes/mazda-car.png",
+                "imageAlt": "Mazda passenger vehicle"
+            }
+        ],
+        "categories": [
+            {
+                "id": "engine",
+                "name": "Engine Parts",
+                "description": "Pistons, gaskets, belts, pumps, mounts and timing kits.",
+                "icon": "⚙",
+                "keywords": "engine piston gasket belt pump timing"
+            },
+            {
+                "id": "brake",
+                "name": "Brake System",
+                "description": "Pads, shoes, discs, drums, calipers and brake fluid.",
+                "icon": "◉",
+                "keywords": "brake pads shoes discs drums calipers"
+            },
+            {
+                "id": "filters",
+                "name": "Filters & Oils",
+                "description": "Oil, air, fuel and cabin filters, engine oils and coolants.",
+                "icon": "▽",
+                "keywords": "filters oil air fuel cabin coolant"
+            },
+            {
+                "id": "suspension",
+                "name": "Suspension & Steering",
+                "description": "Shock absorbers, ball joints, tie rods, bushings and racks.",
+                "icon": "↕",
+                "keywords": "suspension steering shock absorber ball joint"
+            },
+            {
+                "id": "electrical",
+                "name": "Electrical & Batteries",
+                "description": "Batteries, alternators, starters, sensors, plugs and wiring.",
+                "icon": "ϟ",
+                "keywords": "electrical battery alternator starter sensors wiring"
+            },
+            {
+                "id": "belts",
+                "name": "Belts & Chains",
+                "description": "Fan belts, timing belts and chains, tensioners and pulleys.",
+                "icon": "⛓",
+                "keywords": "belts chains timing tensioners pulleys"
+            },
+            {
+                "id": "lubricants",
+                "name": "Lubricants",
+                "description": "Engine, gear and hydraulic oils, grease and coolant.",
+                "icon": "▱",
+                "keywords": "lubricants engine gear hydraulic oil grease"
+            },
+            {
+                "id": "transmission",
+                "name": "Transmission",
+                "description": "Clutch kits, gearbox parts, CV joints and propeller shafts.",
+                "icon": "☼",
+                "keywords": "transmission clutch gearbox cv joints"
+            },
+            {
+                "id": "cooling",
+                "name": "AC & Cooling",
+                "description": "Radiators, compressors, condensers, fans and hoses.",
+                "icon": "❄",
+                "keywords": "ac cooling radiator compressor condenser fan"
+            },
+            {
+                "id": "body",
+                "name": "Body & Lighting",
+                "description": "Headlamps, tail lamps, mirrors, bumpers and body panels.",
+                "icon": "☼",
+                "keywords": "body lighting headlamps tail lamps mirrors bumpers"
+            }
+        ],
+        "partBrands": [
+            "Genuine OEM",
+            "DENSO",
+            "BOSCH",
+            "AISIN",
+            "GATES",
+            "NGK"
+        ]
+    },
+    "ar": {
+        "eyebrow": "مجموعة المركبات",
+        "title": "ماركات السيارات التي نوفر قطعها",
+        "description": "اكتشف قطع الغيار الأصلية والبديلة عالية الجودة لمجموعة من أشهر المركبات التجارية وسيارات الركاب.",
+        "searchPlaceholder": "ابحث عن ماركة السيارة أو فئة قطع الغيار...",
+        "makesTitle": "ماركات السيارات التي نوفرها",
+        "makesDescription": "نوفر الدعم وقطع الغيار لمجموعة من الشركات المصنعة الموثوقة.",
+        "categoriesTitle": "فئات قطع الغيار",
+        "categoriesDescription": "مجموعة واسعة من القطع لدعم أداء سيارتك وسلامتها وموثوقيتها.",
+        "askPrice": "اطلب السعر",
+        "viewParts": "استفسر الآن",
+        "brandsTitle": "ماركات قطع الغيار التي نوفرها",
+        "brandsDescription": "قطع عالية الجودة من الشركات المصنعة الموثوقة ومصادر المعدات الأصلية.",
+        "oemLabel": "قطع أصلية OEM",
+        "quoteTitle": "هل تبحث عن قطعة غيار محددة؟",
+        "quoteDescription": "أرسل لنا موديل السيارة أو رقم القطعة وسنساعدك في التحقق من التوفر والسعر.",
+        "quoteButton": "اطلب عرض سعر",
+        "emptyTitle": "لا توجد نتائج مطابقة",
+        "emptyDescription": "جرّب البحث عن ماركة أو فئة أخرى.",
+        "clearSearch": "مسح البحث",
+        "whatsappGreeting": "مرحباً فريق مون ستار، أود الاستفسار عن قطع غيار السيارات.",
+        "makes": [
+            {
+                "id": "isuzu",
+                "name": "ISUZU",
+                "description": "الشاحنات والبيك أب",
+                "accent": "red",
+                "image": "/images/vehicle-makes/isuzu-truck.png",
+                "imageAlt": "شاحنة إيسوزو"
+            },
+            {
+                "id": "fuso",
+                "name": "FUSO",
+                "description": "شاحنات ميتسوبيشي فوسو",
+                "accent": "blue",
+                "image": "/images/vehicle-makes/fuso-truck.png",
+                "imageAlt": "شاحنة ميتسوبيشي فوسو"
+            },
+            {
+                "id": "mitsubishi",
+                "name": "MITSUBISHI",
+                "description": "البيك أب والسيارات",
+                "accent": "slate",
+                "image": "/images/vehicle-makes/mitsubishi-pickup.png",
+                "imageAlt": "سيارة ميتسوبيشي بيك أب"
+            },
+            {
+                "id": "mazda",
+                "name": "MAZDA",
+                "description": "البيك أب والسيارات",
+                "accent": "blue",
+                "image": "/images/vehicle-makes/mazda-car.png",
+                "imageAlt": "سيارة مازدا"
+            }
+        ],
+        "categories": [
+            {
+                "id": "engine",
+                "name": "قطع المحرك",
+                "description": "المكابس والحشيات والأحزمة والمضخات ومجموعات التوقيت.",
+                "icon": "⚙",
+                "keywords": "محرك مكابس حشيات أحزمة مضخات"
+            },
+            {
+                "id": "brake",
+                "name": "نظام الفرامل",
+                "description": "بطانات وأحذية وأقراص وأسطوانات وملاقط الفرامل.",
+                "icon": "◉",
+                "keywords": "فرامل أقراص بطانات"
+            },
+            {
+                "id": "filters",
+                "name": "الفلاتر والزيوت",
+                "description": "فلاتر الزيت والهواء والوقود والمقصورة وزيوت المحرك.",
+                "icon": "▽",
+                "keywords": "فلاتر زيوت هواء وقود"
+            },
+            {
+                "id": "suspension",
+                "name": "التعليق والتوجيه",
+                "description": "ممتصات الصدمات والمفاصل وأذرع التوجيه.",
+                "icon": "↕",
+                "keywords": "تعليق توجيه ممتصات الصدمات"
+            },
+            {
+                "id": "electrical",
+                "name": "الكهرباء والبطاريات",
+                "description": "البطاريات والمولدات وأجهزة التشغيل والحساسات والأسلاك.",
+                "icon": "ϟ",
+                "keywords": "كهرباء بطاريات مولدات حساسات"
+            },
+            {
+                "id": "belts",
+                "name": "الأحزمة والسلاسل",
+                "description": "أحزمة المراوح والتوقيت والسلاسل والبكرات.",
+                "icon": "⛓",
+                "keywords": "أحزمة سلاسل توقيت بكرات"
+            },
+            {
+                "id": "lubricants",
+                "name": "مواد التشحيم",
+                "description": "زيوت المحرك وناقل الحركة والزيوت الهيدروليكية والشحوم.",
+                "icon": "▱",
+                "keywords": "زيوت تشحيم هيدروليك شحوم"
+            },
+            {
+                "id": "transmission",
+                "name": "ناقل الحركة",
+                "description": "مجموعات القابض وقطع علبة التروس ومفاصل السرعة.",
+                "icon": "☼",
+                "keywords": "ناقل الحركة قابض علبة التروس"
+            },
+            {
+                "id": "cooling",
+                "name": "التكييف والتبريد",
+                "description": "المشعات والضواغط والمكثفات والمراوح والخراطيم.",
+                "icon": "❄",
+                "keywords": "تكييف تبريد مشعات ضواغط"
+            },
+            {
+                "id": "body",
+                "name": "الهيكل والإضاءة",
+                "description": "المصابيح الأمامية والخلفية والمرايا والصدامات.",
+                "icon": "☼",
+                "keywords": "هيكل إضاءة مصابيح مرايا"
+            }
+        ],
+        "partBrands": [
+            "قطع أصلية OEM",
+            "DENSO",
+            "BOSCH",
+            "AISIN",
+            "GATES",
+            "NGK"
+        ]
+    }
+}

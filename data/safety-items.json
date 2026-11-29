@@ -1,0 +1,232 @@
+{
+    "common": {
+        "heroImage": "images/safety-items.png",
+        "heroImageAlt": "Moon Star workplace safety equipment and personal protective equipment",
+        "highlights": [
+            {
+                "icon": "shield",
+                "label": "Certified Products"
+            },
+            {
+                "icon": "truck",
+                "label": "Fast Delivery"
+            },
+            {
+                "icon": "box",
+                "label": "Wide Range"
+            },
+            {
+                "icon": "support",
+                "label": "Expert Support"
+            }
+        ]
+    },
+    "en": {
+        "eyebrow": "SAFETY ITEMS DIVISION",
+        "title": "Safety Equipment",
+        "titleAccent": "& PPE",
+        "description": "Complete safety solutions for people, workplaces and industry.",
+        "searchPlaceholder": "Search safety products, PPE, brands...",
+        "searchButton": "Search",
+        "searchHint": "We reply on WhatsApp with price and availability.",
+        "heroTagTitle": "SAFETY FIRST",
+        "heroTagDescription": "Protection you can trust",
+        "heroTagBottomTitle": "COMPLETE RANGE",
+        "heroTagBottomDescription": "For every worksite",
+        "imageCaption": "WORKPLACE SAFETY • PPE SOLUTIONS",
+        "sectionEyebrow": "SAFETY ITEMS DIVISION",
+        "categoriesTitle": "Protect every worker, on every site.",
+        "categoriesDescription": "Personal protective equipment and site safety supplies for construction, oil & gas, factories, warehouses and workshops.",
+        "askPrice": "Ask for price",
+        "brandsEyebrow": "OUR PRODUCT PARTNERS",
+        "brandsTitle": "Brands we carry",
+        "brandsDescription": "Quality products from trusted safety brands. Contact us for availability and suitable alternatives.",
+        "quoteEyebrow": "MOON STAR TRADING COMPANY",
+        "quoteTitle": "Need safety supplies for your team?",
+        "quoteDescription": "Tell us what your workplace needs. Our team can help you check availability and request a quotation.",
+        "quoteButton": "Request a quotation",
+        "emptyTitle": "No safety categories found",
+        "emptyDescription": "Try another search term or clear your search.",
+        "clearSearch": "Clear search",
+        "loading": "Loading safety products...",
+        "categories": [
+            {
+                "id": "head-protection",
+                "name": "Head Protection",
+                "description": "Safety helmets, hard hats, bump caps and chin straps.",
+                "icon": "⛑️"
+            },
+            {
+                "id": "eye-protection",
+                "name": "Eye Protection",
+                "description": "Safety glasses, goggles, face shields and welding masks.",
+                "icon": "🥽"
+            },
+            {
+                "id": "hearing-protection",
+                "name": "Hearing Protection",
+                "description": "Ear plugs and ear muffs for noisy work environments.",
+                "icon": "🎧"
+            },
+            {
+                "id": "respiratory-protection",
+                "name": "Respiratory Protection",
+                "description": "Dust masks, respirators and replacement filters.",
+                "icon": "😷"
+            },
+            {
+                "id": "hand-protection",
+                "name": "Hand Protection",
+                "description": "Cotton, leather, nitrile, cut-resistant and heat-resistant gloves.",
+                "icon": "🧤"
+            },
+            {
+                "id": "foot-protection",
+                "name": "Foot Protection",
+                "description": "Steel-toe shoes, safety boots and industrial gumboots.",
+                "icon": "🥾"
+            },
+            {
+                "id": "workwear-hi-vis",
+                "name": "Workwear & Hi-Vis",
+                "description": "Reflective vests, jackets, coveralls and rainwear.",
+                "icon": "🦺"
+            },
+            {
+                "id": "fall-protection",
+                "name": "Fall Protection",
+                "description": "Full-body harnesses, safety lanyards and anchorage systems.",
+                "icon": "🪢"
+            },
+            {
+                "id": "fire-safety",
+                "name": "Fire Safety Equipment",
+                "description": "Fire extinguishers, fire blankets, hose reels and alarms.",
+                "icon": "🧯"
+            },
+            {
+                "id": "first-aid",
+                "name": "First Aid & Emergency",
+                "description": "First aid kits, eye wash stations and emergency supplies.",
+                "icon": "🧰"
+            },
+            {
+                "id": "site-safety",
+                "name": "Site Safety & Signage",
+                "description": "Traffic cones, barriers, caution tape and safety signs.",
+                "icon": "🚧"
+            }
+        ],
+        "brands": [
+            "3M",
+            "Honeywell",
+            "uvex",
+            "Delta Plus",
+            "Safety Jogger"
+        ]
+    },
+    "ar": {
+        "eyebrow": "قسم معدات السلامة",
+        "title": "معدات السلامة",
+        "titleAccent": "والوقاية الشخصية",
+        "description": "حلول متكاملة للسلامة وحماية الأفراد وأماكن العمل والمنشآت الصناعية.",
+        "searchPlaceholder": "ابحث عن منتجات السلامة ومعدات الوقاية...",
+        "searchButton": "بحث",
+        "searchHint": "نرد عبر واتساب لمعرفة الأسعار والتوفر.",
+        "heroTagTitle": "السلامة أولاً",
+        "heroTagDescription": "حماية يمكنك الوثوق بها",
+        "heroTagBottomTitle": "مجموعة متكاملة",
+        "heroTagBottomDescription": "لكل موقع عمل",
+        "imageCaption": "سلامة مكان العمل • معدات الوقاية",
+        "sectionEyebrow": "قسم معدات السلامة",
+        "categoriesTitle": "حماية كل عامل في كل موقع.",
+        "categoriesDescription": "معدات الوقاية الشخصية ومستلزمات سلامة المواقع للبناء والنفط والغاز والمصانع والمستودعات وورش العمل.",
+        "askPrice": "اطلب السعر",
+        "brandsEyebrow": "شركاؤنا من العلامات التجارية",
+        "brandsTitle": "العلامات التجارية المتوفرة لدينا",
+        "brandsDescription": "منتجات عالية الجودة من علامات تجارية موثوقة. تواصل معنا لمعرفة التوفر والبدائل المناسبة.",
+        "quoteEyebrow": "شركة مون ستار التجارية",
+        "quoteTitle": "هل تحتاج إلى معدات سلامة لفريقك؟",
+        "quoteDescription": "أخبرنا باحتياجات مكان العمل وسنساعدك في معرفة التوفر وطلب عرض سعر.",
+        "quoteButton": "اطلب عرض سعر",
+        "emptyTitle": "لم يتم العثور على فئات",
+        "emptyDescription": "جرّب كلمة بحث أخرى أو امسح البحث.",
+        "clearSearch": "مسح البحث",
+        "loading": "جاري تحميل منتجات السلامة...",
+        "categories": [
+            {
+                "id": "head-protection",
+                "name": "حماية الرأس",
+                "description": "خوذات السلامة وأغطية الرأس وأحزمة التثبيت.",
+                "icon": "⛑️"
+            },
+            {
+                "id": "eye-protection",
+                "name": "حماية العين",
+                "description": "نظارات السلامة والدروع الواقية وأقنعة اللحام.",
+                "icon": "🥽"
+            },
+            {
+                "id": "hearing-protection",
+                "name": "حماية السمع",
+                "description": "سدادات الأذن وواقيات السمع.",
+                "icon": "🎧"
+            },
+            {
+                "id": "respiratory-protection",
+                "name": "حماية الجهاز التنفسي",
+                "description": "أقنعة الغبار وأجهزة التنفس والفلاتر.",
+                "icon": "😷"
+            },
+            {
+                "id": "hand-protection",
+                "name": "حماية اليدين",
+                "description": "قفازات قطنية وجلديّة ومقاومة للقطع والحرارة.",
+                "icon": "🧤"
+            },
+            {
+                "id": "foot-protection",
+                "name": "حماية القدمين",
+                "description": "أحذية السلامة والأحذية ذات مقدمة فولاذية.",
+                "icon": "🥾"
+            },
+            {
+                "id": "workwear-hi-vis",
+                "name": "ملابس العمل والسترات العاكسة",
+                "description": "سترات عاكسة وملابس عمل وملابس مقاومة للمطر.",
+                "icon": "🦺"
+            },
+            {
+                "id": "fall-protection",
+                "name": "الحماية من السقوط",
+                "description": "أحزمة الأمان وحبال التثبيت وأنظمة الربط.",
+                "icon": "🪢"
+            },
+            {
+                "id": "fire-safety",
+                "name": "معدات مكافحة الحريق",
+                "description": "طفايات الحريق وبطانيات الحريق وبكرات الخراطيم.",
+                "icon": "🧯"
+            },
+            {
+                "id": "first-aid",
+                "name": "الإسعافات الأولية والطوارئ",
+                "description": "حقائب الإسعافات الأولية ومستلزمات الطوارئ.",
+                "icon": "🧰"
+            },
+            {
+                "id": "site-safety",
+                "name": "سلامة المواقع واللوحات",
+                "description": "مخاريط المرور والحواجز ولافتات التحذير.",
+                "icon": "🚧"
+            }
+        ],
+        "brands": [
+            "3M",
+            "Honeywell",
+            "uvex",
+            "Delta Plus",
+            "Safety Jogger"
+        ]
+    }
+}

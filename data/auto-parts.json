@@ -1,0 +1,471 @@
+{
+    "common": {
+        "whatsappMessage": "Hello Moon Star Team, I would like to enquire about this spare part."
+    },
+    "en": {
+        "eyebrow": "AUTOMOTIVE SPARE PARTS",
+        "title": "The right part, in stock, for every vehicle.",
+        "description": "Genuine and quality aftermarket parts for Isuzu, Mitsubishi Fuso, Mitsubishi and Mazda — light and heavy trucks, pickups and passenger cars. Retail and wholesale orders welcome.",
+        "brandsTitle": "VEHICLES WE SUPPORT",
+        "brands": [
+            "Isuzu",
+            "Mitsubishi Fuso",
+            "Mitsubishi",
+            "Mazda"
+        ],
+        "allLabel": "All Parts",
+        "partsTitle": "Explore our spare parts",
+        "partsDescription": "Find the parts you need. Select an item to request availability and pricing directly through WhatsApp.",
+        "searchPlaceholder": "Search by part name, OEM number or vehicle model...",
+        "searchButton": "Search",
+        "enquireLabel": "Enquire on WhatsApp",
+        "viewLabel": "Ask for availability",
+        "noResults": "No spare parts found. Try another search.",
+        "quoteTitle": "Looking for a specific spare part?",
+        "quoteDescription": "Send us the part number, vehicle model or a product photo. Our team will help you find the right part.",
+        "quoteButton": "Request a Quote",
+        "availabilityNote": "Product availability and pricing are confirmed by our sales team.",
+        "categories": [
+            {
+                "id": "engine",
+                "name": "Engine Parts",
+                "icon": "⚙️"
+            },
+            {
+                "id": "brakes",
+                "name": "Brake System",
+                "icon": "🛑"
+            },
+            {
+                "id": "filters",
+                "name": "Filters & Oils",
+                "icon": "🛢️"
+            },
+            {
+                "id": "suspension",
+                "name": "Suspension & Steering",
+                "icon": "🔩"
+            },
+            {
+                "id": "electrical",
+                "name": "Electrical & Batteries",
+                "icon": "🔋"
+            },
+            {
+                "id": "transmission",
+                "name": "Transmission",
+                "icon": "⚙️"
+            },
+            {
+                "id": "cooling",
+                "name": "AC & Cooling",
+                "icon": "❄️"
+            },
+            {
+                "id": "belts",
+                "name": "Belts & Chains",
+                "icon": "🔗"
+            },
+            {
+                "id": "body",
+                "name": "Body & Lighting",
+                "icon": "💡"
+            }
+        ],
+        "parts": [
+            {
+                "id": "p001",
+                "name": "Engine Oil Filter",
+                "oem": "OF-1001",
+                "category": "filters",
+                "vehicle": "Isuzu, Mitsubishi, Mazda",
+                "description": "Engine oil filtration for cleaner engine performance.",
+                "icon": "🛢️",
+                "featured": true
+            },
+            {
+                "id": "p002",
+                "name": "Air Filter",
+                "oem": "AF-1002",
+                "category": "filters",
+                "vehicle": "Isuzu, Mitsubishi Fuso",
+                "description": "Air filtration to help protect engine components.",
+                "icon": "🔘",
+                "featured": true
+            },
+            {
+                "id": "p003",
+                "name": "Fuel Filter",
+                "oem": "FF-1003",
+                "category": "filters",
+                "vehicle": "Isuzu, Mitsubishi, Mazda",
+                "description": "Fuel filtration for diesel and petrol applications.",
+                "icon": "⛽",
+                "featured": false
+            },
+            {
+                "id": "p004",
+                "name": "Front Brake Pad Set",
+                "oem": "BP-1004",
+                "category": "brakes",
+                "vehicle": "Isuzu, Mitsubishi, Mazda",
+                "description": "Brake pads designed for reliable stopping performance.",
+                "icon": "🛑",
+                "featured": true
+            },
+            {
+                "id": "p005",
+                "name": "Brake Disc / Rotor",
+                "oem": "BD-1005",
+                "category": "brakes",
+                "vehicle": "Isuzu, Mitsubishi Fuso",
+                "description": "Brake discs for dependable braking systems.",
+                "icon": "⚙️",
+                "featured": false
+            },
+            {
+                "id": "p006",
+                "name": "Shock Absorber",
+                "oem": "SA-1006",
+                "category": "suspension",
+                "vehicle": "Mitsubishi, Mazda, Isuzu",
+                "description": "Suspension components for improved vehicle stability.",
+                "icon": "🔩",
+                "featured": true
+            },
+            {
+                "id": "p007",
+                "name": "Car Battery",
+                "oem": "BT-1007",
+                "category": "electrical",
+                "vehicle": "Isuzu, Mitsubishi, Mazda",
+                "description": "Automotive batteries for starting and electrical systems.",
+                "icon": "🔋",
+                "featured": true
+            },
+            {
+                "id": "p008",
+                "name": "Alternator",
+                "oem": "AL-1008",
+                "category": "electrical",
+                "vehicle": "Isuzu, Mitsubishi Fuso",
+                "description": "Charging system components for vehicle electrical supply.",
+                "icon": "⚡",
+                "featured": false
+            },
+            {
+                "id": "p009",
+                "name": "Spark Plug",
+                "oem": "SP-1009",
+                "category": "engine",
+                "vehicle": "Mitsubishi, Mazda",
+                "description": "Ignition components for compatible petrol engines.",
+                "icon": "🔌",
+                "featured": false
+            },
+            {
+                "id": "p010",
+                "name": "Clutch Kit",
+                "oem": "CK-1010",
+                "category": "transmission",
+                "vehicle": "Isuzu, Mitsubishi Fuso",
+                "description": "Clutch components for smooth power transmission.",
+                "icon": "⚙️",
+                "featured": true
+            },
+            {
+                "id": "p011",
+                "name": "Radiator",
+                "oem": "RD-1011",
+                "category": "cooling",
+                "vehicle": "Isuzu, Mitsubishi, Mazda",
+                "description": "Cooling system components for engine temperature control.",
+                "icon": "❄️",
+                "featured": false
+            },
+            {
+                "id": "p012",
+                "name": "Drive Belt",
+                "oem": "DB-1012",
+                "category": "belts",
+                "vehicle": "Isuzu, Mitsubishi Fuso, Mazda",
+                "description": "Replacement drive belts for compatible vehicle systems.",
+                "icon": "🔗",
+                "featured": false
+            },
+            {
+                "id": "p013",
+                "name": "Headlight Assembly",
+                "oem": "HL-1013",
+                "category": "body",
+                "vehicle": "Mitsubishi, Mazda, Isuzu",
+                "description": "Vehicle lighting components for improved visibility.",
+                "icon": "💡",
+                "featured": false
+            },
+            {
+                "id": "p014",
+                "name": "Engine Gasket Set",
+                "oem": "EG-1014",
+                "category": "engine",
+                "vehicle": "Isuzu, Mitsubishi Fuso",
+                "description": "Engine sealing components for compatible applications.",
+                "icon": "⚙️",
+                "featured": false
+            },
+            {
+                "id": "p015",
+                "name": "Water Pump",
+                "oem": "WP-1015",
+                "category": "cooling",
+                "vehicle": "Isuzu, Mitsubishi, Mazda",
+                "description": "Engine coolant circulation components.",
+                "icon": "💧",
+                "featured": false
+            },
+            {
+                "id": "p016",
+                "name": "Steering Ball Joint",
+                "oem": "BJ-1016",
+                "category": "suspension",
+                "vehicle": "Isuzu, Mitsubishi",
+                "description": "Steering and suspension joint components.",
+                "icon": "🔧",
+                "featured": false
+            }
+        ]
+    },
+    "ar": {
+        "eyebrow": "قطع غيار السيارات",
+        "title": "القطعة المناسبة لكل مركبة",
+        "description": "نوفر قطع غيار أصلية وبديلة عالية الجودة لإيسوزو وميتسوبيشي فوسو وميتسوبيشي ومازدا. نرحب بطلبات البيع بالجملة والتجزئة.",
+        "brandsTitle": "ماركات المركبات التي نخدمها",
+        "brands": [
+            "إيسوزو",
+            "ميتسوبيشي فوسو",
+            "ميتسوبيشي",
+            "مازدا"
+        ],
+        "allLabel": "جميع القطع",
+        "partsTitle": "استكشف قطع الغيار",
+        "partsDescription": "ابحث عن القطعة التي تحتاجها وتواصل معنا مباشرة عبر واتساب لمعرفة السعر والتوفر.",
+        "searchPlaceholder": "ابحث باسم القطعة أو رقمها أو طراز المركبة...",
+        "searchButton": "بحث",
+        "enquireLabel": "استفسر عبر واتساب",
+        "viewLabel": "استفسر عن التوفر",
+        "noResults": "لم يتم العثور على قطع غيار. جرّب بحثاً آخر.",
+        "quoteTitle": "هل تبحث عن قطعة غيار محددة؟",
+        "quoteDescription": "أرسل رقم القطعة أو طراز المركبة أو صورة المنتج، وسنساعدك في العثور على القطعة المناسبة.",
+        "quoteButton": "اطلب عرض سعر",
+        "availabilityNote": "يتم تأكيد توفر المنتجات وأسعارها من خلال فريق المبيعات.",
+        "categories": [
+            {
+                "id": "engine",
+                "name": "قطع المحرك",
+                "icon": "⚙️"
+            },
+            {
+                "id": "brakes",
+                "name": "نظام الفرامل",
+                "icon": "🛑"
+            },
+            {
+                "id": "filters",
+                "name": "الفلاتر والزيوت",
+                "icon": "🛢️"
+            },
+            {
+                "id": "suspension",
+                "name": "التعليق والتوجيه",
+                "icon": "🔩"
+            },
+            {
+                "id": "electrical",
+                "name": "الكهرباء والبطاريات",
+                "icon": "🔋"
+            },
+            {
+                "id": "transmission",
+                "name": "ناقل الحركة",
+                "icon": "⚙️"
+            },
+            {
+                "id": "cooling",
+                "name": "التبريد والتكييف",
+                "icon": "❄️"
+            },
+            {
+                "id": "belts",
+                "name": "الأحزمة والسلاسل",
+                "icon": "🔗"
+            },
+            {
+                "id": "body",
+                "name": "الهيكل والإضاءة",
+                "icon": "💡"
+            }
+        ],
+        "parts": [
+            {
+                "id": "p001",
+                "name": "فلتر زيت المحرك",
+                "oem": "OF-1001",
+                "category": "filters",
+                "vehicle": "إيسوزو، ميتسوبيشي، مازدا",
+                "description": "فلتر زيت لحماية المحرك.",
+                "icon": "🛢️",
+                "featured": true
+            },
+            {
+                "id": "p002",
+                "name": "فلتر هواء",
+                "oem": "AF-1002",
+                "category": "filters",
+                "vehicle": "إيسوزو، ميتسوبيشي فوسو",
+                "description": "فلتر هواء لحماية مكونات المحرك.",
+                "icon": "🔘",
+                "featured": true
+            },
+            {
+                "id": "p003",
+                "name": "فلتر وقود",
+                "oem": "FF-1003",
+                "category": "filters",
+                "vehicle": "إيسوزو، ميتسوبيشي، مازدا",
+                "description": "فلتر وقود للمركبات المتوافقة.",
+                "icon": "⛽",
+                "featured": false
+            },
+            {
+                "id": "p004",
+                "name": "طقم فحمات الفرامل الأمامية",
+                "oem": "BP-1004",
+                "category": "brakes",
+                "vehicle": "إيسوزو، ميتسوبيشي، مازدا",
+                "description": "فحمات فرامل لأداء توقف موثوق.",
+                "icon": "🛑",
+                "featured": true
+            },
+            {
+                "id": "p005",
+                "name": "قرص الفرامل",
+                "oem": "BD-1005",
+                "category": "brakes",
+                "vehicle": "إيسوزو، ميتسوبيشي فوسو",
+                "description": "أقراص فرامل للمركبات المتوافقة.",
+                "icon": "⚙️",
+                "featured": false
+            },
+            {
+                "id": "p006",
+                "name": "ممتص الصدمات",
+                "oem": "SA-1006",
+                "category": "suspension",
+                "vehicle": "ميتسوبيشي، مازدا، إيسوزو",
+                "description": "مكونات نظام التعليق.",
+                "icon": "🔩",
+                "featured": true
+            },
+            {
+                "id": "p007",
+                "name": "بطارية سيارة",
+                "oem": "BT-1007",
+                "category": "electrical",
+                "vehicle": "إيسوزو، ميتسوبيشي، مازدا",
+                "description": "بطاريات أنظمة تشغيل المركبات.",
+                "icon": "🔋",
+                "featured": true
+            },
+            {
+                "id": "p008",
+                "name": "دينامو السيارة",
+                "oem": "AL-1008",
+                "category": "electrical",
+                "vehicle": "إيسوزو، ميتسوبيشي فوسو",
+                "description": "مكونات نظام شحن البطارية.",
+                "icon": "⚡",
+                "featured": false
+            },
+            {
+                "id": "p009",
+                "name": "شمعة الإشعال",
+                "oem": "SP-1009",
+                "category": "engine",
+                "vehicle": "ميتسوبيشي، مازدا",
+                "description": "مكونات إشعال لمحركات البنزين المتوافقة.",
+                "icon": "🔌",
+                "featured": false
+            },
+            {
+                "id": "p010",
+                "name": "طقم القابض",
+                "oem": "CK-1010",
+                "category": "transmission",
+                "vehicle": "إيسوزو، ميتسوبيشي فوسو",
+                "description": "مكونات نظام نقل الحركة.",
+                "icon": "⚙️",
+                "featured": true
+            },
+            {
+                "id": "p011",
+                "name": "رادياتير",
+                "oem": "RD-1011",
+                "category": "cooling",
+                "vehicle": "إيسوزو، ميتسوبيشي، مازدا",
+                "description": "مكونات نظام تبريد المحرك.",
+                "icon": "❄️",
+                "featured": false
+            },
+            {
+                "id": "p012",
+                "name": "سير المحرك",
+                "oem": "DB-1012",
+                "category": "belts",
+                "vehicle": "إيسوزو، ميتسوبيشي فوسو، مازدا",
+                "description": "أحزمة تشغيل للمركبات المتوافقة.",
+                "icon": "🔗",
+                "featured": false
+            },
+            {
+                "id": "p013",
+                "name": "مجموعة المصابيح الأمامية",
+                "oem": "HL-1013",
+                "category": "body",
+                "vehicle": "ميتسوبيشي، مازدا، إيسوزو",
+                "description": "مكونات إضاءة المركبات.",
+                "icon": "💡",
+                "featured": false
+            },
+            {
+                "id": "p014",
+                "name": "طقم جوانات المحرك",
+                "oem": "EG-1014",
+                "category": "engine",
+                "vehicle": "إيسوزو، ميتسوبيشي فوسو",
+                "description": "مكونات إحكام إغلاق المحرك.",
+                "icon": "⚙️",
+                "featured": false
+            },
+            {
+                "id": "p015",
+                "name": "مضخة مياه",
+                "oem": "WP-1015",
+                "category": "cooling",
+                "vehicle": "إيسوزو، ميتسوبيشي، مازدا",
+                "description": "مكونات تدوير سائل تبريد المحرك.",
+                "icon": "💧",
+                "featured": false
+            },
+            {
+                "id": "p016",
+                "name": "مفصل التوجيه",
+                "oem": "BJ-1016",
+                "category": "suspension",
+                "vehicle": "إيسوزو، ميتسوبيشي",
+                "description": "مكونات التوجيه والتعليق.",
+                "icon": "🔧",
+                "featured": false
+            }
+        ]
+    }
+}

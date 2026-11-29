@@ -1,0 +1,136 @@
+{
+    "common": {
+        "phone": "+966570553126",
+        "phoneDisplay": "+966 57 055 3126",
+        "whatsapp": "966570553126",
+        "email": "moonstardammam@gmail.com",
+        "mailingAddress": "P.O. Box 7191, Dammam 32432",
+        "crVat": "2050234212 / 311288374600003",
+        "mainAddress": "Omar Ibn Abdul Aziz Street, Al Mohammadiya, Al Khodariyah, Dammam",
+        "hours": {
+            "days": "Saturday – Thursday",
+            "time": "7:30 AM – 12:00 PM and 2:00 PM – 7:30 PM",
+            "closed": "Friday"
+        }
+    },
+    "en": {
+        "eyebrow": "WE ARE HERE TO HELP",
+        "title": "Let's talk about your requirements.",
+        "description": "Looking for genuine automobile spare parts or safety equipment? Send us your enquiry. Our team will help you find the right products at the right price.",
+        "contactTitle": "Get in touch",
+        "contactDescription": "Reach our team directly using any of the contact options below.",
+        "phoneLabel": "PHONE",
+        "whatsappLabel": "WHATSAPP",
+        "emailLabel": "EMAIL ADDRESS",
+        "addressLabel": "MAIN BRANCH ADDRESS",
+        "mailingLabel": "MAILING ADDRESS",
+        "vatLabel": "CR / VAT NUMBER",
+        "branchesLink": "Explore all branches",
+        "chatButton": "Chat with our team",
+        "hoursLabel": "BUSINESS HOURS",
+        "hoursTitle": "When you can reach us",
+        "openDays": "Working days",
+        "workingHours": "Business hours",
+        "closedLabel": "Weekly holiday",
+        "closedText": "Closed",
+        "formEyebrow": "SEND US A MESSAGE",
+        "formTitle": "Request a quotation",
+        "formDescription": "Complete the form below and we'll connect you with the right team on WhatsApp.",
+        "nameLabel": "Your full name",
+        "phoneFieldLabel": "Mobile number",
+        "divisionLabel": "Select division",
+        "needLabel": "How can we help you?",
+        "namePlaceholder": "Enter your full name",
+        "phonePlaceholder": "Enter your mobile number",
+        "divisionPlaceholder": "Choose a division",
+        "needPlaceholder": "Tell us the part number, vehicle model and year, or safety items and quantities...",
+        "nameRequired": "Please enter your name.",
+        "phoneRequired": "Please enter your phone number.",
+        "phoneInvalid": "Please enter a valid phone number.",
+        "divisionRequired": "Please select a division.",
+        "needRequired": "Please describe your requirements.",
+        "submitButton": "Send enquiry on WhatsApp",
+        "formNote": "Your enquiry will be sent directly to our WhatsApp team.",
+        "whatsappMessageTitle": "NEW CUSTOMER ENQUIRY",
+        "messageName": "Customer Name",
+        "messagePhone": "Phone Number",
+        "messageDivision": "Division",
+        "messageRequirement": "Requirement",
+        "messageClosing": "Thank you. Looking forward to your response.",
+        "divisions": [
+            {
+                "value": "Auto Spare Parts",
+                "label": "Automobile Spare Parts"
+            },
+            {
+                "value": "Safety Items",
+                "label": "Safety Items & Equipment"
+            },
+            {
+                "value": "General Enquiry",
+                "label": "General Enquiry"
+            }
+        ],
+        "footerNote": "Moon Star Trading Company – Your trusted automobile spare parts partner."
+    },
+    "ar": {
+        "eyebrow": "نحن هنا لمساعدتك",
+        "title": "دعنا نتحدث عن احتياجاتك.",
+        "description": "هل تبحث عن قطع غيار سيارات أصلية أو معدات سلامة؟ أرسل استفسارك وسيساعدك فريقنا في العثور على المنتجات المناسبة بأفضل الأسعار.",
+        "contactTitle": "تواصل معنا",
+        "contactDescription": "يمكنك التواصل مباشرة مع فريقنا باستخدام أي من وسائل الاتصال التالية.",
+        "phoneLabel": "الهاتف",
+        "whatsappLabel": "واتساب",
+        "emailLabel": "البريد الإلكتروني",
+        "addressLabel": "عنوان الفرع الرئيسي",
+        "mailingLabel": "العنوان البريدي",
+        "vatLabel": "رقم السجل التجاري / الضريبة",
+        "branchesLink": "استكشف جميع الفروع",
+        "chatButton": "تواصل مع فريقنا",
+        "hoursLabel": "ساعات العمل",
+        "hoursTitle": "أوقات التواصل معنا",
+        "openDays": "أيام العمل",
+        "workingHours": "ساعات العمل",
+        "closedLabel": "العطلة الأسبوعية",
+        "closedText": "مغلق",
+        "formEyebrow": "أرسل لنا رسالة",
+        "formTitle": "طلب عرض سعر",
+        "formDescription": "أكمل النموذج أدناه وسنقوم بتوصيلك بالفريق المناسب عبر واتساب.",
+        "nameLabel": "الاسم الكامل",
+        "phoneFieldLabel": "رقم الجوال",
+        "divisionLabel": "اختر القسم",
+        "needLabel": "كيف يمكننا مساعدتك؟",
+        "namePlaceholder": "أدخل اسمك الكامل",
+        "phonePlaceholder": "أدخل رقم جوالك",
+        "divisionPlaceholder": "اختر القسم",
+        "needPlaceholder": "أدخل رقم القطعة أو موديل السيارة وسنتها أو معدات السلامة والكميات المطلوبة...",
+        "nameRequired": "يرجى إدخال اسمك.",
+        "phoneRequired": "يرجى إدخال رقم هاتفك.",
+        "phoneInvalid": "يرجى إدخال رقم هاتف صحيح.",
+        "divisionRequired": "يرجى اختيار القسم.",
+        "needRequired": "يرجى توضيح متطلباتك.",
+        "submitButton": "إرسال الاستفسار عبر واتساب",
+        "formNote": "سيتم إرسال استفسارك مباشرة إلى فريقنا عبر واتساب.",
+        "whatsappMessageTitle": "استفسار جديد من عميل",
+        "messageName": "اسم العميل",
+        "messagePhone": "رقم الهاتف",
+        "messageDivision": "القسم",
+        "messageRequirement": "المتطلبات",
+        "messageClosing": "شكراً لكم، نتطلع إلى ردكم.",
+        "divisions": [
+            {
+                "value": "Auto Spare Parts",
+                "label": "قطع غيار السيارات"
+            },
+            {
+                "value": "Safety Items",
+                "label": "معدات السلامة"
+            },
+            {
+                "value": "General Enquiry",
+                "label": "استفسار عام"
+            }
+        ],
+        "footerNote": "شركة مون ستار للتجارة – شريكك الموثوق لقطع غيار السيارات."
+    }
+}
